@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>monblanproject</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <main class="profile-page">
+      <img
+        class="decor-shape decor-shape--top"
+        src="assets/images/top-shape.png"
+        alt=""
+        aria-hidden="true"
+      />
+      <img
+        class="decor-shape decor-shape--bottom"
+        src="assets/images/bottom-shape.svg"
+        alt=""
+        aria-hidden="true"
+      />
+
+      <header class="profile-header">
+        <div class="profile-header__visual" aria-hidden="true">
+          <img
+            class="profile-header__logo"
+            src="assets/images/logo-monblan.png"
+            alt=""
+          />
+        </div>
+
+        <section class="profile-header__content" aria-label="Profile summary">
+          <div class="profile-header__topline">
+            <h1 class="profile-header__title">monblanproject</h1>
+            <button class="profile-header__start" type="button">
+              Start on 17-02-2016
+            </button>
+          </div>
+
+          <dl class="profile-stats">
+            <div class="profile-stats__item">
+              <dt class="profile-stats__value">870</dt>
+              <dd class="profile-stats__label">posts</dd>
+            </div>
+            <div class="profile-stats__item">
+              <dt class="profile-stats__value">11,787</dt>
+              <dd class="profile-stats__label">followers</dd>
+            </div>
+            <div class="profile-stats__item">
+              <dt class="profile-stats__value">112</dt>
+              <dd class="profile-stats__label">following</dd>
+            </div>
+          </dl>
+
+          <form class="date-filter" aria-label="Date filter">
+            <label class="date-filter__label" for="date-from">Date</label>
+
+            <div class="date-field">
+              <input
+                class="date-field__input"
+                id="date-from"
+                name="date-from"
+                type="text"
+                placeholder="from"
+                autocomplete="off"
+              />
+              <button
+                class="date-field__button date-field__button--clear"
+                type="button"
+                data-clear-for="date-from"
+                aria-label="Clear from date"
+              >
+                <span class="icon icon--close" aria-hidden="true"></span>
+              </button>
+              <button
+                class="date-field__button date-field__button--calendar"
+                type="button"
+                data-open-for="date-from"
+                aria-label="Open from date calendar"
+              >
+                <span class="icon icon--calendar" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <div class="date-field date-field--selected">
+              <input
+                class="date-field__input"
+                id="date-to"
+                name="date-to"
+                type="text"
+                autocomplete="off"
+              />
+              <button
+                class="date-field__button date-field__button--clear"
+                type="button"
+                data-clear-for="date-to"
+                aria-label="Clear selected date"
+              >
+                <span class="icon icon--close" aria-hidden="true"></span>
+              </button>
+              <button
+                class="date-field__button date-field__button--calendar"
+                type="button"
+                data-open-for="date-to"
+                aria-label="Open selected date calendar"
+              >
+                <span class="icon icon--calendar" aria-hidden="true"></span>
+              </button>
+            </div>
+          </form>
+        </section>
+      </header>
+
+      <section class="content-area" aria-label="Profile posts">
+        <div class="view-switcher" aria-label="Choose post layout">
+          <button
+            class="view-switcher__button view-switcher__button--active"
+            type="button"
+            data-view="tiles"
+            aria-label="Tiles view"
+            aria-pressed="true"
+          >
+            <span class="icon icon--grid" aria-hidden="true"></span>
+          </button>
+          <button
+            class="view-switcher__button"
+            type="button"
+            data-view="rows"
+            aria-label="Rows view"
+            aria-pressed="false"
+          >
+            <span class="icon icon--list" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <div class="posts posts--tiles" id="posts" aria-live="polite"></div>
+
+        <button class="load-more" id="load-more" type="button">
+          LOAD MORE
+        </button>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <linearGradient id="forestBg" x1="200" y1="0" x2="200" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#15271d"/><stop offset="1" stop-color="#07100b"/>
+  </linearGradient>
+  <rect width="400" height="400" fill="url(#forestBg)"/>
+  <g stroke="#2e4a35" stroke-width="13" opacity=".8">
+    <path d="M42 0v400"/><path d="M110 0v400"/><path d="M279 0v400"/><path d="M351 0v400"/>
+  </g>
+  <path fill="#604323" d="M0 346c79-41 149-48 213-19 65 30 127 32 187 8v65H0v-54z"/>
+  <path fill="#6e8a46" opacity=".55" d="M0 120c71 15 123-7 177-37 73-41 138-27 223 17v103c-82-52-149-57-211-18C122 227 59 221 0 169v-49z"/>
+</svg>

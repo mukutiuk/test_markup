@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+  <linearGradient id="mountainBg" x1="200" y1="0" x2="200" y2="400" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#b8c8d4"/><stop offset=".5" stop-color="#687d91"/><stop offset="1" stop-color="#273845"/>
+  </linearGradient>
+  <rect width="400" height="400" fill="url(#mountainBg)"/>
+  <path fill="#e9edf0" d="M-29 325 106 122l58 96 72-132 193 239v75H-29z"/>
+  <path fill="#263846" d="M-30 351 106 180l66 122 65-150 193 199v49H-30z"/>
+  <path fill="#ffffff" opacity=".8" d="m106 122 26 77-43-25zm130-36 28 92-56-38z"/>
+</svg>
